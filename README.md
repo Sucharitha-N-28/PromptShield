@@ -48,7 +48,7 @@ Open in browser:
 http://localhost:8501
 
 ## Demo
-<your-video-link>
+https://drive.google.com/file/d/1YMyI_wL-nDqqcapjzU8W0lJExJo4zGzu/view?usp=sharing
 
 ## Conclusion
 The system shows that rule-based guardrails provide high accuracy, while hybrid models improve semantic understanding. Combining both leads to a more robust solution.
